@@ -9,6 +9,11 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  build: {
+    rollupOptions: {
+      input: { main: resolve(__dirname, 'index.html'), small: resolve(__dirname, 'small-projects/index.html') },
+    },
+  },
   resolve: {
     alias: {
       '@': resolve(__dirname, 'src'),
